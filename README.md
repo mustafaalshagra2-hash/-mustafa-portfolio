@@ -23,7 +23,7 @@ A full-stack web application built for the MIS 457 — Week 9 (Authentication an
 - Server-side ownership checks so only the organizer can update or delete an event.
 - Input validation and a privacy notice.
 
-See the [Events Management System project overview](projects/events-management-system/README.md) for its architecture, API routes, and local setup.
+See the [Events Management System repository](https://github.com/mustafaalshagra2-hash/events-management-system) for the source code, architecture, API routes, and local setup.
 
 ## Portfolio website
 
