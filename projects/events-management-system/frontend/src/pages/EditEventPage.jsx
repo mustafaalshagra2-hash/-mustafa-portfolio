@@ -68,7 +68,7 @@ function EditEventPage() {
     return () => {
       isMounted = false;
     };
-  }, [id, userName]);
+  }, [id, userId]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
